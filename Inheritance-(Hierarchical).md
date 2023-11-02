@@ -1,4 +1,4 @@
-Vehicle Class
+## Vehicle Class
 ```java
 class Vehicle {
     protected String manufacturer;
@@ -17,7 +17,7 @@ class Vehicle {
 }
 ```
 
-Car Class
+## Car Class
 ```java
 class Car extends Vehicle {
     private int numberOfSeats;
@@ -56,7 +56,7 @@ class Car extends Vehicle {
 }
 ```
 
-Bus Class
+## Bus Class
 ```java
 class Bus extends Vehicle {
     private int seatingCapacity;
