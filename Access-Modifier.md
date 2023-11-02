@@ -23,6 +23,16 @@ Here's a list of the modifiers with their accessibility:
 
 4. __Private__: Members with private access can be accessed only within their own class.
 
+
+## Example for 'Default' Modifier
+```java
+class DefaultClass {
+    void defaultMethod() {
+        // Can be accessed from any other class
+    }
+}
+```
+
 ## Example for 'Public' Modifier
 ```java
 public class PublicClass {
