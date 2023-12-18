@@ -1,5 +1,6 @@
 ## Quizzes
 
+1. [Quiz-1](https://forms.gle/PvZU2dG6UGzvkJG38)
 1. [Quiz-Java Interface](https://forms.gle/nacCLBnrw6KmUUoa7)
 
 ## YouTube
